@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Awis Farm – Telur Bebek Segar Pilihan</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Lato:wght@300;400;700&family=Satisfy&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#dashboard" class="logo nav-link" data-section="dashboard">
+        <div class="logo__icon">
+          <img src="/logo.png" alt="Logo Awis Farm" class="logo__image" />
+        </div>
+        <div class="logo__text">
+          <span class="logo__name">Awis Farm</span>
+          <span class="logo__tagline">Telur Bebek Premium</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <ul class="nav__list">
+          <li><a href="#dashboard" class="nav__link nav-link active" data-section="dashboard">Dashboard</a></li>
+          <li><a href="#sejarah"   class="nav__link nav-link"         data-section="sejarah">Sejarah</a></li>
+          <li><a href="#manfaat"   class="nav__link nav-link"         data-section="manfaat">Manfaat</a></li>
+          <li><a href="#keunggulan" class="nav__link nav-link"        data-section="keunggulan">Keunggulan</a></li>
+          <li><a href="#pesan"     class="nav__link nav-link nav__link--cta" data-section="pesan">Pesan Sekarang</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO / DASHBOARD ===== -->
+    <section class="section hero" id="dashboard">
+      <div class="hero__bg-shapes">
+        <div class="shape shape--1"></div>
+        <div class="shape shape--2"></div>
+        <div class="shape shape--3"></div>
+      </div>
+      <div class="hero__content">
+        <p class="hero__pretitle">🦆 Langsung dari Peternakan Kami</p>
+        <h1 class="hero__title">
+          Telur Bebek <em>Segar</em><br/>Setiap Hari
+        </h1>
+        <p class="hero__desc">
+          Awis Farm menghadirkan telur bebek berkualitas premium dari peternakan tradisional yang dikelola dengan penuh kasih sayang. Sehat, segar, dan lezat — langsung ke meja makan Anda.
+        </p>
+        <div class="hero__actions">
+          <a href="#pesan" class="btn btn--primary nav-link" data-section="pesan">Pesan Sekarang</a>
+          <a href="#sejarah" class="btn btn--ghost nav-link" data-section="sejarah">Kenali Kami</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__num">5+</span>
+            <span class="stat__label">Tahun Berpengalaman</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num">300+</span>
+            <span class="stat__label">Ekor Bebek</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num">Siap Melayani</span>
+            <span class="stat__label">Pelanggan Setia</span>
+          </div>
+        </div>
+      </div>
+      
+    </section>
+
+    <!-- ===== SEJARAH ===== -->
+    <section class="section sejarah" id="sejarah">
+      <div class="section__container">
+        <div class="sejarah__visual">
+          <div class="farm-illustration">
+           <div class="farm-scene">
+  <img src="/logo.png" alt="Peternakan Awis Farm" 
+       style="width:100%; height:100%; object-fit:cover;" />
+  <div class="year-badge">Est. 2019</div>
+</div>
+          </div>
+        </div>
+        <div class="sejarah__content">
+          <div class="section__label">Tentang Kami</div>
+          <h2 class="section__title">Perjalanan Panjang <em>Awis Farm</em></h2>
+          <p class="sejarah__text">
+            Awis Farm . Didirikan pada tahun 2020 oleh bapak sugito di kampung adijaya, terbanggi besar, lampung tengah, peternakan ini dimulai hanya dengan <strong>200 ekor bebek</strong> saja, kemudian sekarang di teruskan oleh anak dan istri beliau dengan kapasitas bebek 300 ekor.
+          </p>
+          <p class="sejarah__text">
+            Dengan metode peternakan tradisional yang dipadukan teknologi modern, kini Awis Farm telah berkembang menjadi salah satu pemasok telur bebek terpercaya di kampung adijaya. Setiap telur diproduksi dengan standar kebersihan dan gizi terbaik.
+          </p>
+          <div class="timeline">
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <span class="timeline__year">2020</span>
+                <span class="timeline__event">Berdiri dengan 200 ekor bebek pertama</span>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <span class="timeline__year">2023</span>
+                <span class="timeline__event">Ekspansi kandang, 250+ ekor bebek</span>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <span class="timeline__year">2025</span>
+                <span class="timeline__event">300+ ekor</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MANFAAT ===== -->
+    <section class="section manfaat" id="manfaat">
+      <div class="section__container section__container--center">
+        <div class="section__label">Mengapa Telur Bebek?</div>
+        <h2 class="section__title">Manfaat Luar Biasa <em>Telur Bebek</em></h2>
+        <p class="section__subtitle">Lebih dari sekadar makanan — telur bebek adalah investasi terbaik untuk kesehatan keluarga Anda.</p>
+
+        <div class="manfaat__grid">
+          <div class="manfaat__card" data-delay="0">
+            <div class="manfaat__icon">🧬</div>
+            <h3 class="manfaat__title">Protein Tinggi</h3>
+            <p class="manfaat__desc">Mengandung protein lengkap dengan asam amino esensial lebih tinggi dibanding telur ayam, membantu pertumbuhan dan perbaikan jaringan otot.</p>
+          </div>
+          <div class="manfaat__card" data-delay="1">
+            <div class="manfaat__icon">🧠</div>
+            <h3 class="manfaat__title">Kolin untuk Otak</h3>
+            <p class="manfaat__desc">Kandungan kolin tinggi mendukung fungsi otak, memori, dan konsentrasi. Sangat baik untuk anak dalam masa pertumbuhan.</p>
+          </div>
+          <div class="manfaat__card" data-delay="2">
+            <div class="manfaat__icon">🦴</div>
+            <h3 class="manfaat__title">Kalsium & Fosfor</h3>
+            <p class="manfaat__desc">Memperkuat tulang dan gigi. Cocok untuk ibu hamil, menyusui, dan lansia yang membutuhkan asupan mineral lebih tinggi.</p>
+          </div>
+          <div class="manfaat__card" data-delay="3">
+            <div class="manfaat__icon">❤️</div>
+            <h3 class="manfaat__title">Vitamin B12</h3>
+            <p class="manfaat__desc">Kaya vitamin B12 yang menjaga kesehatan sel darah merah dan sistem saraf, mencegah anemia dan menjaga vitalitas tubuh.</p>
+          </div>
+          <div class="manfaat__card" data-delay="4">
+            <div class="manfaat__icon">👁️</div>
+            <h3 class="manfaat__title">Antioksidan Kuat</h3>
+            <p class="manfaat__desc">Lutein dan zeaxanthin melindungi mata dari degenerasi, sementara selenium dan vitamin E melawan radikal bebas dalam tubuh.</p>
+          </div>
+          <div class="manfaat__card" data-delay="5">
+            <div class="manfaat__icon">⚡</div>
+            <h3 class="manfaat__title">Energi Tahan Lama</h3>
+            <p class="manfaat__desc">Lemak sehat omega-3 memberikan energi stabil sepanjang hari tanpa lonjakan gula darah. Cocok untuk atlet dan pekerja aktif.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KEUNGGULAN ===== -->
+    <section class="section keunggulan" id="keunggulan">
+      <div class="section__container">
+        <div class="keunggulan__content">
+          <div class="section__label">Kenapa Pilih Kami?</div>
+          <h2 class="section__title">Keunggulan <em>Awis Farm</em></h2>
+          <p class="keunggulan__desc">Kami tidak hanya menjual telur — kami menghadirkan kepercayaan, kualitas, dan dedikasi yang sudah teruji waktu.</p>
+          <div class="keunggulan__list">
+           <div class="keunggulan__item">
+  <div class="keunggulan__check">✓</div>
+  <div>
+    <strong>Kesehatan Bebek Terjaga</strong>
+    <p>Bebek kami dirawat dengan penuh perhatian, rutin divaksin, dan dipantau kesehatannya setiap hari.</p>
+  </div>
+</div>
+            <div class="keunggulan__item">
+              <div class="keunggulan__check">✓</div>
+              <div>
+                <strong>Segar Setiap Hari</strong>
+                <p>Telur dipanen pagi hari dan langsung tersedia untuk dikirim ke pelanggan.</p>
+              </div>
+            </div>
+            <div class="keunggulan__item">
+              <div class="keunggulan__check">✓</div>
+              <div>
+                <strong>Bebek Bebas Kandang</strong>
+                <p>Sistem peternakan semi-ekstensif memastikan bebek bahagia dan sehat.</p>
+              </div>
+            </div>
+            <div class="keunggulan__item">
+              <div class="keunggulan__check">✓</div>
+              <div>
+                <strong>Harga Langsung Peternak</strong>
+                <p>Tidak ada perantara — Anda mendapat harga terbaik langsung dari sumbernya.</p>
+              </div>
+            </div>
+            <div class="keunggulan__item">
+              <div class="keunggulan__check">✓</div>
+              <div>
+                <strong>Pengiriman Cepat & Aman</strong>
+                <p>Dikemas dengan hati-hati untuk memastikan telur tiba dalam kondisi sempurna.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="keunggulan__visual">
+          <div class="badge-stack">
+            <div class="quality-badge quality-badge--1">
+  <span class="quality-badge__icon">🩺</span>
+  <span>Sehat</span>
+</div>
+            <div class="quality-badge quality-badge--2">
+              <span class="quality-badge__icon">🥚</span>
+              <span>Segar Harian</span>
+            </div>
+            <div class="quality-badge quality-badge--3">
+              <span class="quality-badge__icon">🏆</span>
+              <span>Terpercaya</span>
+            </div>
+            <div class="quality-badge quality-badge--4">
+              <span class="quality-badge__icon">🚚</span>
+              <span>Cepat Kirim</span>
+            </div>
+            <div class="central-egg">
+              
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PEMESANAN ===== -->
+    <section class="section pesan" id="pesan">
+      <div class="section__container section__container--center">
+        <div class="section__label">Form Pemesanan</div>
+        <h2 class="section__title">Pesan Sekarang, <em>Segar Tiba Esok!</em></h2>
+        <p class="section__subtitle">Isi form di bawah ini dan kami akan segera menghubungi Anda via WhatsApp.</p>
+
+        <div class="order-wrapper">
+          <!-- Info Panel -->
+          <div class="order__info-panel">
+            <h3 class="order__info-title">Daftar Harga</h3>
+            <div class="price-table">
+              <div class="price-row">
+                <span class="price-row__label">🥚 Standar</span>
+                <div class="price-row__prices">
+                  <span>Bijian: <strong>Rp 2.000</strong>/butir</span>
+                  <span>Karpetan: <strong>Rp 60.000</strong>/karpet</span>
+                </div>
+              </div>
+              <div class="price-row">
+                <span class="price-row__label">🥚 Besar</span>
+                <div class="price-row__prices">
+                  <span>Bijian: <strong>Rp 2.200</strong>/butir</span>
+                  <span>Karpetan: <strong>Rp 66.000</strong>/karpet</span>
+                </div>
+              </div>
+            </div>
+            <div class="info-note">
+              <span class="info-note__icon">ℹ️</span>
+              <span><strong>1 Karpet = 30 Butir Telur</strong>. Harga karpetan sudah termasuk diskon kemasan.</span>
+            </div>
+            <div class="fresh-guarantee">
+              <div class="fresh-guarantee__icon">✨</div>
+              <div>
+                <strong>Garansi Kesegaran</strong>
+                <p>Jika telur tidak segar saat diterima, kami ganti 100%</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Order Form -->
+          <div class="order__form-panel">
+            <form class="order-form" id="orderForm" novalidate>
+
+              <!-- Nama Pemesan -->
+              <div class="form-group">
+                <label class="form-label" for="namaField">👤 Nama Pemesan</label>
+                <input type="text" id="namaField" class="form-input" placeholder="Contoh: Budi Santoso" autocomplete="name" />
+              </div>
+
+              <!-- Ukuran Telur -->
+              <div class="form-group">
+                <label class="form-label">🥚 Ukuran Telur</label>
+                <div class="toggle-group" id="ukuranGroup">
+                  <button type="button" class="toggle-btn active" data-value="standar" data-price="2000">
+                    <span class="toggle-btn__label">Standar</span>
+                    <span class="toggle-btn__price">Rp 2.000/butir</span>
+                  </button>
+                  <button type="button" class="toggle-btn" data-value="besar" data-price="2200">
+                    <span class="toggle-btn__label">Besar</span>
+                    <span class="toggle-btn__price">Rp 2.200/butir</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Tipe Pembelian -->
+              <div class="form-group">
+                <label class="form-label">📦 Tipe Pembelian</label>
+                <div class="toggle-group" id="tipeGroup">
+                  <button type="button" class="toggle-btn active" data-value="bijian">
+                    <span class="toggle-btn__label">Bijian</span>
+                    <span class="toggle-btn__price">Per butir</span>
+                  </button>
+                  <button type="button" class="toggle-btn" data-value="karpetan">
+                    <span class="toggle-btn__label">Karpetan</span>
+                    <span class="toggle-btn__price">1 karpet = 30 butir</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Jumlah -->
+              <div class="form-group">
+                <label class="form-label" for="jumlahField">
+                  🔢 Jumlah <span id="jumlahUnit" class="form-label__unit">(Butir)</span>
+                </label>
+                <div class="qty-control">
+                  <button type="button" class="qty-btn" id="qtyMinus" aria-label="Kurangi">−</button>
+                  <input type="number" id="jumlahField" class="form-input qty-input" value="1" min="1" max="9999" />
+                  <button type="button" class="qty-btn" id="qtyPlus" aria-label="Tambah">+</button>
+                </div>
+              </div>
+              <!-- Opsi Antar / Ambil -->
+<div class="form-group">
+  <label class="form-label">🚗 Metode Pengambilan</label>
+  <div class="toggle-group" id="metodePengirimanGroup">
+    <button type="button" class="toggle-btn active" data-value="antar">
+      <span class="toggle-btn__icon">🚚</span>
+      <span class="toggle-btn__label">Diantar</span>
+      <span class="toggle-btn__price">Ke alamat Anda</span>
+    </button>
+    <button type="button" class="toggle-btn" data-value="ambil">
+      <span class="toggle-btn__icon">🏪</span>
+      <span class="toggle-btn__label">Ambil Sendiri</span>
+      <span class="toggle-btn__price">Di peternakan</span>
+    </button>
+  </div>
+</div>
+
+<!-- Blok Alamat (muncul jika pilih Diantar) -->
+<div class="form-group delivery-block" id="deliveryBlock">
+  <label class="form-label" for="provinsiField">📍 Provinsi</label>
+  <select id="provinsiField" class="form-input form-select">
+    <option value="">-- Pilih Provinsi --</option>
+  </select>
+</div>
+
+<div class="form-group delivery-block" id="kotaBlock">
+  <label class="form-label" for="kotaField">🏙️ Kabupaten / Kota</label>
+  <select id="kotaField" class="form-input form-select" disabled>
+    <option value="">-- Pilih Kab/Kota --</option>
+  </select>
+</div>
+
+<div class="form-group delivery-block" id="kecamatanBlock">
+  <label class="form-label" for="kecamatanField">🏘️ Kecamatan</label>
+  <select id="kecamatanField" class="form-input form-select" disabled>
+    <option value="">-- Pilih Kecamatan --</option>
+  </select>
+</div>
+
+<div class="form-group delivery-block" id="alamatDetailBlock">
+  <label class="form-label" for="alamatDetailField">🏠 Alamat Lengkap</label>
+  <textarea id="alamatDetailField" class="form-input form-textarea"
+    placeholder="Contoh: Jl. Merdeka No. 12, RT 03/RW 01, dekat Masjid..." rows="3"></textarea>
+</div>
+
+<!-- Blok Ambil Sendiri (muncul jika pilih Ambil) -->
+<div class="form-group pickup-block hidden" id="pickupBlock">
+  <div class="pickup-info">
+    <div class="pickup-info__icon">📍</div>
+    <div class="pickup-info__content">
+      <strong>Lokasi Peternakan Awis Farm</strong>
+      <p>Jl. 3, RT 13,Depan TPQ Thoriqul Huda, Kampung Adijaya,Kec. Terbanggi Besar,Kab. Lampung Tengah</p>
+      <p class="pickup-info__hours">🕗 Jam Operasional: <strong>07.00 – 17.00 WIB</strong> (Setiap hari)</p>
+    </div>
+  </div>
+  <div class="form-group" style="margin-top:12px;">
+    <label class="form-label" for="waktuAmbilField">🕐 Estimasi Waktu Ambil</label>
+    <select id="waktuAmbilField" class="form-input form-select">
+      <option value="">-- Pilih Waktu --</option>
+      <option value="07.00 - 09.00 WIB">07.00 – 09.00 WIB (Pagi)</option>
+      <option value="09.00 - 11.00 WIB">09.00 – 11.00 WIB (Pagi)</option>
+      <option value="11.00 - 13.00 WIB">11.00 – 13.00 WIB (Siang)</option>
+      <option value="13.00 - 15.00 WIB">13.00 – 15.00 WIB (Siang)</option>
+      <option value="15.00 - 17.00 WIB">15.00 – 17.00 WIB (Sore)</option>
+    </select>
+  </div>
+</div>
+
+              <!-- Catatan -->
+              <div class="form-group">
+                <label class="form-label" for="catatanField">📝 Catatan (Opsional)</label>
+                <textarea id="catatanField" class="form-input form-textarea" placeholder="Contoh: Telur untuk diasinkan, mohon pilih yang besar-besar..."></textarea>
+              </div>
+
+              <!-- Total Harga -->
+              <div class="total-display">
+                <div class="total-display__breakdown" id="totalBreakdown">
+                  <span id="breakdownText">1 butir × Rp 2.000</span>
+                </div>
+                <div class="total-display__main">
+                  <span class="total-display__label">Total Harga</span>
+                  <span class="total-display__amount" id="totalAmount">Rp 2.000</span>
+                </div>
+              </div>
+
+              <!-- Submit -->
+              <button type="submit" class="btn btn--whatsapp" id="submitBtn">
+                <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                </svg>
+                Pesan via WhatsApp
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">🦆 Awis Farm</span>
+        <p class="footer__tagline">Telur Bebek Premium, Langsung dari Peternakan.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#dashboard" class="footer__link nav-link" data-section="dashboard">Dashboard</a>
+        <a href="#sejarah"   class="footer__link nav-link" data-section="sejarah">Sejarah</a>
+        <a href="#manfaat"   class="footer__link nav-link" data-section="manfaat">Manfaat</a>
+        <a href="#keunggulan" class="footer__link nav-link" data-section="keunggulan">Keunggulan</a>
+        <a href="#pesan"     class="footer__link nav-link" data-section="pesan">Pesan</a>
+      </div>
+      <p class="footer__copy">© 2025 Awis Farm. Semua hak dilindungi. Dibuat dengan 🤍 untuk keluarga Indonesia.</p>
+    </div>
+  </footer>
+
+  <!-- ===== SUCCESS MODAL ===== -->
+  <div class="modal-overlay" id="successModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal__emoji">🎉</div>
+      <h3 class="modal__title" id="modalTitle">Pesanan Diterima!</h3>
+      <p class="modal__body" id="modalBody">Pesanan Anda sedang kami proses.</p>
+      <p class="modal__note">Anda akan diarahkan ke WhatsApp untuk konfirmasi pesanan.</p>
+      <button class="btn btn--primary modal__close" id="modalClose">Tutup</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
